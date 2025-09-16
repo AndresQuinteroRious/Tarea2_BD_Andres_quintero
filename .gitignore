@@ -1,0 +1,3 @@
+# Specific files to ignore
+mysql_it_proyect/
+bin/
